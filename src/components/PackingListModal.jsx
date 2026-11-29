@@ -219,7 +219,7 @@ export default function PackingListModal({
               onChange={(e) => handleSelectFacility(e.target.value)}
               className="w-full bg-white border border-emerald-300 rounded-xl px-3 py-2 text-xs font-extrabold text-slate-900 focus:outline-none focus:border-emerald-600 cursor-pointer shadow-2xs"
             >
-              <option value="">-- Chọn cơ sở trong huyện ({facilitiesList.length} cơ sở) hoặc tự gõ tay --</option>
+              <option value="">-- Chọn cơ sở trong khu vực ({facilitiesList.length} cơ sở) hoặc tự gõ tay --</option>
               {facilitiesList.map((fac) => (
                 <option key={fac.id} value={fac.id}>
                   {fac.ownerName || fac.facilityName} - {fac.commune || 'Krông Bông'} ({fac.speciesList?.map(s => s.vietnameseName).join(', ') || 'Chưa có loài'})

@@ -723,9 +723,9 @@ export default function MapView({
             <button
               onClick={() => mapInstanceRef.current && mapInstanceRef.current.setZoom(12)}
               className="px-2.5 py-1 text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg transition-colors"
-              title="Zoom mức Toàn Huyện (12x)"
+              title="Zoom mức Toàn Khu Vực (12x)"
             >
-              Toàn Huyện (12x)
+              Toàn Khu Vực (12x)
             </button>
 
             <div className="flex items-center gap-0.5 ml-1 border-l border-slate-200 pl-1">

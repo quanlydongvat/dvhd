@@ -1675,7 +1675,7 @@ export default function App() {
   // Export Excel
   const handleExportExcelClick = async () => {
     if (currentUser?.role === 'ADMIN' || currentUser?.role === 'STAFF') {
-      // Admin và Cán bộ (dlc-krb) có quyền mở modal xuất báo cáo tổng hợp mẫu (Toàn huyện / 5 Xã)
+      // Admin và Cán bộ (dlc-krb) có quyền mở modal xuất báo cáo tổng hợp mẫu (Toàn khu vực / 5 Xã)
       setIsExportModalOpen(true);
     } else {
       // Cơ sở nuôi chỉ xuất Sổ Mẫu số 10 của chính cơ sở đó

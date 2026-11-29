@@ -414,7 +414,7 @@ export default function AnalyticsView({ facilitiesList = [] }) {
 
     const allStats = {
       name: 'Tất cả loài',
-      scientificName: 'Tổng hợp toàn huyện',
+      scientificName: 'Tổng hợp toàn khu vực',
       father: allFather,
       mother: allMother,
       otherMale: allOtherMale,
@@ -1037,7 +1037,7 @@ export default function AnalyticsView({ facilitiesList = [] }) {
               <div>
                 <h3 className="text-sm font-bold text-slate-900 flex items-center gap-2">
                   <Award className="w-4 h-4 text-amber-500 flex-shrink-0" />
-                  <span>Top 5 cơ sở nuôi quy mô lớn nhất huyện</span>
+                  <span>Top 5 cơ sở nuôi quy mô lớn nhất khu vực</span>
                 </h3>
                 <p className="text-[11px] text-slate-500 font-medium">
                   Xếp hạng các cơ sở theo tổng số lượng cá thể đang quản lý
@@ -1118,7 +1118,7 @@ export default function AnalyticsView({ facilitiesList = [] }) {
                 onChange={(e) => setSelectedBreedingSpecies(e.target.value)}
                 className="text-xs bg-slate-50 border border-slate-200 font-semibold text-slate-800 px-2.5 py-1.5 rounded-xl outline-none focus:border-emerald-500 cursor-pointer max-w-[200px] truncate"
               >
-                <option value="ALL">Tất cả loài (Toàn huyện)</option>
+                <option value="ALL">Tất cả loài (Toàn khu vực)</option>
                 {speciesBreedingStats.speciesList.map((sp) => (
                   <option key={sp.name} value={sp.name}>
                     {sp.name} ({sp.grandTotal} con)
@@ -1161,14 +1161,14 @@ export default function AnalyticsView({ facilitiesList = [] }) {
               <div className="min-w-0">
                 <span className="font-bold text-slate-900 truncate block">
                   {currentBreedingData.name}
-                  {currentBreedingData.scientificName && currentBreedingData.scientificName !== 'Tổng hợp toàn huyện' && (
+                  {currentBreedingData.scientificName && currentBreedingData.scientificName !== 'Tổng hợp toàn khu vực' && (
                     <span className="text-[11px] font-normal italic text-slate-500 ml-1.5">
                       ({currentBreedingData.scientificName})
                     </span>
                   )}
                 </span>
                 <span className="text-[11px] text-slate-500">
-                  {selectedBreedingSpecies === 'ALL' ? `${facilitiesList.length} cơ sở toàn huyện` : `Phân bố tại ${currentBreedingData.facilitiesCount} cơ sở nuôi`}
+                  {selectedBreedingSpecies === 'ALL' ? `${facilitiesList.length} cơ sở toàn khu vực` : `Phân bố tại ${currentBreedingData.facilitiesCount} cơ sở nuôi`}
                 </span>
               </div>
               <div className="text-right flex-shrink-0">

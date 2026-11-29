@@ -136,7 +136,7 @@ export default function LeftSidebar({
                     <div className="text-left leading-tight">
                       <div className="font-bold">Trang Chủ & Thống Kê</div>
                       <div className={`text-[10px] font-medium ${isNavActive('HOME') ? 'text-emerald-100' : 'text-slate-400'}`}>
-                        Tổng quan toàn huyện
+                        Tổng quan toàn khu vực
                       </div>
                     </div>
                   </div>
@@ -368,7 +368,7 @@ export default function LeftSidebar({
                 <div className="text-left">
                   <div className="leading-tight text-slate-800 group-hover:text-emerald-950">
                     {currentUser?.role === 'ADMIN' || currentUser?.role === 'STAFF'
-                      ? 'Xuất Báo Cáo (Toàn huyện)'
+                      ? 'Xuất Báo Cáo (Toàn khu vực)'
                       : 'Xuất Sổ Ghi Chép (Cơ sở)'}
                   </div>
                   <div className="text-[10px] text-slate-500 font-medium">Xuất biểu mẫu Excel (.xlsx)</div>

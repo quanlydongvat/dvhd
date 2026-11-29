@@ -455,7 +455,7 @@ export default function PackingListView({
                     </span>
                   </h2>
                   <p className="text-xs text-slate-600 font-medium">
-                    Phân tích thị phần và quy mô thương mại động vật hoang dã trên toàn địa bàn huyện
+                    Phân tích thị phần và quy mô thương mại động vật hoang dã trên toàn địa bàn khu vực
                   </p>
                 </div>
               </div>

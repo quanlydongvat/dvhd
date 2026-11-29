@@ -419,7 +419,7 @@ export default function SummaryView({
                 className="flex items-center gap-2 bg-slate-800 hover:bg-slate-900 text-white px-4 py-2 rounded-xl text-xs font-bold transition-all shadow-md hover:scale-[1.02] active:scale-[0.98] w-full md:w-auto justify-center cursor-pointer"
               >
                 <Download className="w-4 h-4" />
-                <span>Xuất Báo Cáo Toàn Huyện (Bảng 1.1)</span>
+                <span>Xuất Báo Cáo Toàn Khu Vực (Bảng 1.1)</span>
               </button>
             </>
           )}

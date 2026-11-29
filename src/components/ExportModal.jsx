@@ -22,7 +22,7 @@ export default function ExportModal({ onClose, onExport }) {
         {/* Body */}
         <div className="p-5 flex-1 overflow-y-auto">
           <p className="text-sm text-slate-600 mb-4">
-            Vui lòng chọn phạm vi xuất báo cáo. Bạn có thể xuất báo cáo cho toàn huyện hoặc chọn từng xã cụ thể.
+            Vui lòng chọn phạm vi xuất báo cáo. Bạn có thể xuất báo cáo cho toàn khu vực hoặc chọn từng xã cụ thể.
           </p>
 
           <label className="block text-sm font-bold text-slate-700 mb-1.5">Phạm vi dữ liệu:</label>
@@ -35,7 +35,7 @@ export default function ExportModal({ onClose, onExport }) {
               onChange={(e) => setSelectedCommune(e.target.value)}
               className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl focus:ring-emerald-500 focus:border-emerald-500 sm:text-sm text-slate-900 font-medium"
             >
-              <option value="ALL">Toàn 5 Xã (Toàn huyện)</option>
+              <option value="ALL">Toàn 5 Xã (Toàn khu vực)</option>
               {COMMUNES.map(c => (
                 <option key={c} value={c}>{c}</option>
               ))}

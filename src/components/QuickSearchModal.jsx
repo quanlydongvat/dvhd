@@ -175,7 +175,7 @@ export default function QuickSearchModal({
         type: 'ACTION',
         badge: '📥 Xuất dữ liệu',
         badgeColor: 'bg-emerald-100 text-emerald-900 border-emerald-300',
-        title: 'Xuất Báo Cáo Excel (Toàn Huyện / Xã)',
+        title: 'Xuất Báo Cáo Excel (Toàn Khu Vực / Xã)',
         subtitle: 'Tải file biểu mẫu Excel chuẩn Thông tư 85/2025/TT-BNNMT',
         keywords: 'xuat bao cao excel toan huyen bieu mau tt85',
         icon: Download,

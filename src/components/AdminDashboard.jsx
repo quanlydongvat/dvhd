@@ -362,7 +362,7 @@ export default function AdminDashboard({ facilitiesList = [], onDeleteFacility }
                                 <div className="text-[10px] text-slate-500">Chủ hộ: {fac.ownerName} • 📍 {fac.commune}</div>
                               </div>
                             ) : u.role === 'ADMIN' ? (
-                              <span className="text-purple-700 font-bold">Toàn Huyện</span>
+                              <span className="text-purple-700 font-bold">Toàn Khu Vực</span>
                             ) : u.role === 'STAFF' ? (
                               <span className="text-amber-800 font-bold">Cán bộ Hạt Kiểm lâm</span>
                             ) : (
